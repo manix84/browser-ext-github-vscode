@@ -1,6 +1,6 @@
-# Changelog
+# 📝 Changelog
 
-## 0.1.0
+## 🚀 0.1.0
 
 - Initial browser extension project.
 - Add **Clone in VS Code** button for GitHub repository pages.

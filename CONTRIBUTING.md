@@ -1,8 +1,8 @@
-# Contributing
+# 🤝 Contributing
 
 Thanks for helping improve `browser-ext-github-vscode`.
 
-## Project scope
+## 🎯 Project Scope
 
 The v0.1 extension is intentionally small:
 
@@ -13,7 +13,7 @@ The v0.1 extension is intentionally small:
 
 Before adding a larger feature, open an issue so the behavior and browser impact can be discussed.
 
-## Development
+## 🛠️ Development
 
 Install dependencies:
 
@@ -40,7 +40,7 @@ npm run package:chrome
 npm run package:firefox
 ```
 
-## Git hooks
+## 🪝 Git Hooks
 
 Enable the repository-managed pre-commit hook:
 
@@ -50,7 +50,7 @@ git config core.hooksPath .githooks
 
 The hook runs linting, typechecking, tests, and the version pre-commit check.
 
-## Versioning
+## 🧭 Versioning
 
 Keep versions consistent between:
 
@@ -60,7 +60,7 @@ Keep versions consistent between:
 
 Do not bump versions for docs-only changes.
 
-## Pull requests
+## 📦 Pull Requests
 
 Pull requests should include:
 

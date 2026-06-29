@@ -1,6 +1,6 @@
-# Code of Conduct
+# 🤝 Code of Conduct
 
-## Our standard
+## ⭐ Our Standard
 
 This project should be a practical, respectful place to discuss bugs, browser behavior, extension packaging, and related development work.
 
@@ -18,11 +18,11 @@ Unacceptable behavior includes:
 - Publishing private information without explicit permission.
 - Disruptive behavior that makes normal project work harder.
 
-## Scope
+## 📍 Scope
 
 This code of conduct applies in project spaces, including GitHub issues, pull requests, discussions, and maintainer-controlled community channels.
 
-## Enforcement
+## 🛡️ Enforcement
 
 Maintainers may edit, hide, or delete comments; close issues or pull requests; block users; or take other reasonable moderation action when behavior violates this code.
 

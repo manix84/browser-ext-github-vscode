@@ -1,4 +1,4 @@
-# Support
+# 🧰 Support
 
 Use GitHub issues for support requests, bug reports, and feature requests.
 

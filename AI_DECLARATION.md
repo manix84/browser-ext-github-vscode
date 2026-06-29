@@ -1,4 +1,4 @@
-# AI Declaration
+# 🤖 AI Declaration
 
 All project code is written by the human developer.
 

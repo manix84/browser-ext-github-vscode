@@ -1,6 +1,6 @@
-# What's New
+# ✨ What's New
 
-## 0.1.0
+## 🚀 0.1.0
 
 - Added a **Clone in VS Code** button to GitHub repository pages.
 - Added Chrome and Firefox Manifest V3 builds.

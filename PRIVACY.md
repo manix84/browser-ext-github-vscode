@@ -1,4 +1,4 @@
-# Privacy Policy
+# 🔒 Privacy Policy
 
 Effective date: 2026-06-29
 
@@ -17,14 +17,14 @@ The extension only reads the current GitHub page URL and DOM so it can detect re
 
 Clicking the button opens a local `vscode://` protocol URL. Browser and operating system handling of that protocol is outside the extension.
 
-## Permissions
+## 🔐 Permissions
 
 The extension requests access only to GitHub pages so the content script can run on repository pages. It does not request clipboard, storage, account, or broad browsing permissions.
 
-## Data sharing
+## 📤 Data Sharing
 
 No data is sold, shared, transferred, or processed by an external service controlled by this extension.
 
-## Contact
+## 📬 Contact
 
 Open a GitHub issue for privacy questions that can be discussed publicly. Do not include private repository URLs, secrets, access tokens, or account data in public issues.

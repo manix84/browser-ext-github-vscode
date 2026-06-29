@@ -1,6 +1,6 @@
-# Security Policy
+# 🔐 Security Policy
 
-## Supported versions
+## ✅ Supported Versions
 
 Security fixes are handled for the current release line.
 
@@ -8,7 +8,7 @@ Security fixes are handled for the current release line.
 | ------- | --------- |
 | 0.1.x   | Yes       |
 
-## Reporting a vulnerability
+## 🚨 Reporting a Vulnerability
 
 Please do not open a public issue for a suspected vulnerability.
 
@@ -19,7 +19,7 @@ Report security concerns privately to the repository owner through GitHub. Inclu
 - Affected browser and extension version.
 - Any relevant page URL shape or manifest behavior.
 
-## Security model
+## 🧱 Security Model
 
 The extension is content-script-only in v0.1.0.
 

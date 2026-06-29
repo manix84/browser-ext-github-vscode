@@ -4,7 +4,7 @@ A lightweight browser extension that adds a **Clone in VS Code** button to GitHu
 
 Screenshot placeholder: add a store-ready screenshot after the first manual browser check.
 
-## Supported browsers
+## 🌐 Supported Browsers
 
 - Chrome
 - Firefox
@@ -12,14 +12,14 @@ Screenshot placeholder: add a store-ready screenshot after the first manual brow
 - Brave
 - Other Chromium-based browsers that support Manifest V3 extensions
 
-## Features
+## ✨ Features
 
 - Adds one **Clone in VS Code** button to GitHub repository pages.
 - Opens VS Code with `vscode://vscode.git/clone?url=<encoded-repo-url>`.
 - Uses no background script, popup, storage, analytics, or GitHub API access.
 - Keeps Chrome and Firefox manifests separate while sharing the same content script.
 
-## Install locally
+## 🧪 Install Locally
 
 Build the extension first:
 
@@ -28,7 +28,7 @@ npm ci
 npm run build
 ```
 
-### Chrome and Chromium browsers
+### Chrome and Chromium Browsers
 
 1. Open `chrome://extensions`.
 2. Enable Developer Mode.
@@ -41,7 +41,7 @@ npm run build
 2. Click "Load Temporary Add-on".
 3. Select `dist/firefox/manifest.json`.
 
-## Commands
+## 🛠️ Commands
 
 ```sh
 npm run dev
@@ -61,7 +61,7 @@ Packaged extensions are written to:
 - `packages/browser-ext-github-vscode-chrome.zip`
 - `packages/browser-ext-github-vscode-firefox.zip`
 
-## Git hooks
+## 🪝 Git Hooks
 
 Enable the repository-managed pre-commit hook:
 
@@ -71,13 +71,13 @@ git config core.hooksPath .githooks
 
 The hook runs linting, typechecking, tests, and the pre-commit version check.
 
-## Privacy
+## 🔒 Privacy
 
 The extension does not collect analytics, send data to external servers, store browsing history, require account access, or modify repository data. It only reads the current GitHub page URL and DOM so it can add the VS Code button.
 
 See [PRIVACY.md](PRIVACY.md) for the full policy.
 
-## Community health
+## 🤝 Community Health
 
 - [Contributing](CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
@@ -86,7 +86,7 @@ See [PRIVACY.md](PRIVACY.md) for the full policy.
 - [What's New](WHATSNEW.md)
 - [AI Declaration](AI_DECLARATION.md)
 
-## Versioning
+## 🧭 Versioning
 
 This project uses semantic versioning.
 
@@ -97,7 +97,7 @@ This project uses semantic versioning.
 
 Versions must stay consistent between `package.json`, `manifests/chrome.json`, and `manifests/firefox.json`.
 
-## Roadmap
+## 🗺️ Roadmap
 
 ### v0.1.0
 
