@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub VS Code Clone",
+  "version": "0.1.0",
+  "description": "Adds a Clone in VS Code button to GitHub repository pages.",
+  "host_permissions": ["https://github.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*"],
+      "js": ["content/index.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "browser-ext-github-vscode@manix84.github.io"
+    }
+  }
+}
