@@ -84,6 +84,7 @@ See [PRIVACY.md](PRIVACY.md) for the full policy.
 - [Security Policy](SECURITY.md)
 - [Support](SUPPORT.md)
 - [What's New](WHATSNEW.md)
+- [AI Declaration](AI_DECLARATION.md)
 
 ## Versioning
 
