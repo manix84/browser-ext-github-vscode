@@ -77,6 +77,14 @@ The extension does not collect analytics, send data to external servers, store b
 
 See [PRIVACY.md](PRIVACY.md) for the full policy.
 
+## Community health
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [What's New](WHATSNEW.md)
+
 ## Versioning
 
 This project uses semantic versioning.
