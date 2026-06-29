@@ -1,5 +1,9 @@
 # 📝 Changelog
 
+## 🚀 0.1.1
+
+- Added a project icon and generated browser extension icon sizes.
+
 ## 🚀 0.1.0
 
 - Initial browser extension project.

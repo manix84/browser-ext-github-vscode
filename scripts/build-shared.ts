@@ -8,12 +8,12 @@ export type BrowserTarget = "chrome" | "firefox";
 const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 export async function buildBrowser(target: BrowserTarget): Promise<void> {
-  const viteOutDir = resolve(rootDir, "dist/.vite");
+  const viteOutDir = resolve(rootDir, `dist/.vite-${target}`);
   const browserOutDir = resolve(rootDir, `dist/${target}`);
 
   await rm(viteOutDir, { recursive: true, force: true });
   await rm(browserOutDir, { recursive: true, force: true });
-  await build({ configFile: resolve(rootDir, "vite.config.ts") });
+  await build({ build: { outDir: viteOutDir }, configFile: resolve(rootDir, "vite.config.ts") });
   await mkdir(browserOutDir, { recursive: true });
   await cp(viteOutDir, browserOutDir, { recursive: true });
   await copyManifest(target, browserOutDir);

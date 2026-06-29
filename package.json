@@ -1,6 +1,6 @@
 {
   "name": "browser-ext-github-vscode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Browser extension that adds a Clone in VS Code button to GitHub repository pages.",
   "type": "module",
   "license": "MIT",
@@ -12,6 +12,7 @@
     "build:firefox": "node --import tsx/esm scripts/build-firefox.ts",
     "package:chrome": "npm run build:chrome && node --import tsx/esm scripts/package-extension.ts chrome",
     "package:firefox": "npm run build:firefox && node --import tsx/esm scripts/package-extension.ts firefox",
+    "icons:generate": "node --import tsx/esm scripts/generate-icons.ts",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

@@ -1,5 +1,9 @@
 # ✨ What's New
 
+## 🚀 0.1.1
+
+- Added a project icon for browser extension listings and local extension views.
+
 ## 🚀 0.1.0
 
 - Added a **Clone in VS Code** button to GitHub repository pages.

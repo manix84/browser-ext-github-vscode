@@ -50,6 +50,7 @@ npm run build:chrome
 npm run build:firefox
 npm run package:chrome
 npm run package:firefox
+npm run icons:generate
 npm run lint
 npm run typecheck
 npm run test
